@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Team Checker</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+<style>
+
+body{
+background:linear-gradient(to right,#dfead7,#e9edf5);
+height:100vh;
+}
+
+.card-custom{
+width:600px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+background:#f8f9fa;
+}
+
+.nav-btn{
+color:white;
+border:none;
+padding:6px 15px;
+border-radius:8px;
+font-weight:600;
+background:linear-gradient(to right,#ff5f6d,#4facfe,#43e97b);
+}
+
+.btn-signup{
+border:none;
+color:white;
+font-weight:600;
+background:linear-gradient(to right,#ff5f6d,#4facfe,#43e97b,#f9d423);
+}
+
+#image img{
+width:300px;
+margin-top:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar bg-light px-4 shadow">
+
+<span class="navbar-brand fw-bold">Intramurals SY 2025-2026</span>
+
+<div class="d-flex gap-2">
+<a href="index.html" class="btn nav-btn">Sign Up</a>
+<a href="checker.html" class="btn nav-btn">Team Checker</a>
+<a href="players.html" class="btn nav-btn">Players</a>
+</div>
+
+</nav>
+
+<div class="d-flex justify-content-center align-items-center vh-100">
+
+<div class="card card-custom p-4">
+
+<h2 class="text-center mb-4">Intramurals Team Checker</h2>
+
+<label>Online Registration?</label><br>
+<input type="radio" name="registration" value="yes" checked> Yes
+<input type="radio" name="registration" value="no"> No
+
+<br><br>
+
+<label>Medical Clearance?</label><br>
+<input type="radio" name="clearance" value="yes" checked> Yes
+<input type="radio" name="clearance" value="no"> No
+
+<br><br>
+
+<label>Grade Level</label>
+<select id="level" class="form-select mb-2">
+<option value="7">7</option>
+<option value="8">8</option>
+<option value="9">9</option>
+<option value="10">10</option>
+</select>
+
+<label>Section</label>
+<select id="section" class="form-select">
+<option value="emerald">Emerald</option>
+<option value="ruby">Ruby</option>
+</select>
+
+<br>
+
+<button onclick="intramsChecker()" class="btn btn-signup w-100">
+Check Team
+</button>
+
+<div class="text-center mt-3">
+
+<div id="output"></div>
+<div id="image"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,284 @@
+/* FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Quicksand:wght@400;600&display=swap');
+
+
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+/* BODY */
+
+body{
+
+font-family:'Quicksand',sans-serif;
+color:black;
+
+background-image:url("background.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+
+min-height:100vh;
+
+}
+
+
+/* NAVBAR */
+
+nav{
+
+position:fixed;
+top:0;
+left:0;
+
+width:100%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px 40px;
+
+background:linear-gradient(90deg,green,red,yellow,blue);
+
+box-shadow:0 6px 20px rgba(0,0,0,0.5);
+
+z-index:100;
+
+}
+
+nav h1{
+
+font-family:'Orbitron',sans-serif;
+letter-spacing:2px;
+
+}
+
+nav button{
+
+border:none;
+padding:10px 18px;
+margin-left:10px;
+
+border-radius:8px;
+
+cursor:pointer;
+
+font-weight:bold;
+
+background:white;
+color:black;
+
+transition:0.25s;
+
+}
+
+nav button:hover{
+
+transform:scale(1.1);
+background:yellow;
+
+}
+
+
+/* SIGNUP CARD */
+
+#signup{
+
+position:absolute;
+
+top:160px;
+left:80px;
+
+width:380px;
+
+padding:35px;
+
+border-radius:25px;
+
+background:rgba(0,0,0,0.7);
+
+backdrop-filter:blur(12px);
+
+box-shadow:
+0 0 15px red,
+0 0 25px blue,
+0 0 35px green;
+
+transform:rotate(-3deg);
+
+transition:0.4s;
+
+}
+
+
+/* HOVER EFFECT */
+
+#signup:hover{
+
+transform:rotate(0deg) scale(1.05);
+
+box-shadow:
+0 0 20px red,
+0 0 30px yellow,
+0 0 40px blue;
+
+}
+
+
+/* SIGNUP TITLE */
+
+#signup h2{
+
+font-family:'Orbitron',sans-serif;
+
+font-size:30px;
+
+margin-bottom:20px;
+
+background:linear-gradient(90deg,green,red,yellow,blue);
+-webkit-background-clip:text;
+color:transparent;
+
+}
+
+
+/* INPUT FIELDS */
+
+input{
+
+width:100%;
+
+padding:14px;
+
+margin:10px 0;
+
+border:none;
+
+border-radius:10px;
+
+font-size:15px;
+
+outline:none;
+
+background:rgba(255,255,255,0.9);
+
+}
+
+
+/* SIGNUP BUTTON */
+
+#signup button{
+
+width:100%;
+
+padding:14px;
+
+margin-top:15px;
+
+font-size:16px;
+
+font-weight:bold;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+color:white;
+
+background:linear-gradient(90deg,green,red,yellow,blue);
+
+background-size:300%;
+
+transition:0.4s;
+
+}
+
+
+/* BUTTON HOVER */
+
+#signup button:hover{
+
+background-position:right;
+
+transform:scale(1.08);
+
+box-shadow:0 0 20px yellow;
+
+}
+
+
+/* OTHER SECTIONS */
+
+.section{
+
+position:absolute;
+
+right:80px;
+
+width:360px;
+
+padding:30px;
+
+border-radius:20px;
+
+background:rgba(0,0,0,0.65);
+
+backdrop-filter:blur(8px);
+
+box-shadow:0 0 20px rgba(0,0,0,0.6);
+
+}
+
+
+/* TEAM CHECKER */
+
+#team{
+
+top:200px;
+
+}
+
+
+/* PLAYERS */
+
+#players{
+
+top:420px;
+
+}
+
+
+/* LIST */
+
+ul{
+list-style:none;
+margin-top:10px;
+}
+
+li{
+
+padding:10px;
+
+margin:6px;
+
+border-radius:8px;
+
+background:linear-gradient(90deg,
+rgba(0,255,0,0.5),
+rgba(255,0,0,0.5),
+rgba(255,255,0,0.5),
+rgba(0,0,255,0.5));
+
+font-weight:bold;
+
+}
